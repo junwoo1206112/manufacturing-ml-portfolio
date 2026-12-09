@@ -45,7 +45,7 @@ venv\Scripts\activate          # Windows
 pip install -r requirements-tested.txt
 python main.py                 # 전체 파이프라인 실행
 python dashboard/app.py        # 대시보드 (http://localhost:PORT, 기본 5001)
-pytest -v                      # 테스트 (86개)
+pytest -v                      # 자동 테스트
 ```
 
 ---
@@ -85,9 +85,9 @@ flowchart LR
 | **설비 모니터링** | 설비 건강 점수 및 RUL 예측 | 임계값 + 신뢰도 모델 |
 | **설정 중심 아키텍처** | `config/config.yaml` 기반 설정 관리 | PyYAML, deep-merge |
 | **SHAP 해석** | 개별 예측에 대한 특성 기여도 분석 | TreeExplainer, KernelExplainer |
-| **데이터 드리프트 감지** | 실시간 분포 변화 모니터링 | KS test + PSI |
+| **데이터 드리프트 감지** | 합성 데이터 배치의 분포 변화 확인 | KS test + PSI |
 | **SQL 이력 관리** | 실행·센서·모델·드리프트 결과의 조회 가능한 이력 | SQLite, parameterized SQL, FK |
-| **실시간 대시보드** | 인터랙티브 모니터링 UI | Flask, Chart.js |
+| **대시보드** | 저장된 합성 데이터 결과를 확인하는 모니터링 UI | Flask, Chart.js |
 
 ### 기술 스택
 
@@ -98,7 +98,7 @@ flowchart LR
 - **Visualization**: Matplotlib, Seaborn, Chart.js
 - **Web**: Flask, Bootstrap
 - **Infrastructure**: Docker, docker-compose, GitHub Actions
-- **Testing**: pytest (86 tests)
+- **Testing**: pytest
 
 ---
 
@@ -156,7 +156,7 @@ manufacturing-simulation-portfolio/
 │   ├── templates/index.html
 │   └── static/{css/style.css, js/dashboard.js}
 │
-├── tests/                           # 86개 테스트
+├── tests/                           # 자동 테스트
 │   ├── test_config.py
 │   ├── test_data.py
 │   ├── test_model.py
@@ -278,7 +278,7 @@ manufacturing-simulation-portfolio/
 ### 왜 KS test + PSI 이중 검증인가?
 - **KS test**: 분포의 위치·형태 차이 감지에 민감
 - **PSI**: 업계 표준 지표로 소규모 이동에도 반응
-- PSI 구간은 기준 기간에서만 적합해, 실시간 배치가 기준선을 바꾸지 않도록 함
+- PSI 구간은 기준 기간에서만 적합해, 이후 평가 배치가 기준선을 바꾸지 않도록 함
 - 상호 보완적 관계로 위양성률 낮춤
 
 ---
