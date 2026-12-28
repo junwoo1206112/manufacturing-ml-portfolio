@@ -39,3 +39,7 @@ The expected final command output is `750` for this recorded execution. Re-runni
 - The data and drift scenario are synthetic; the metrics are not claims about a production line.
 - Flask's development server and SQLite are intentional for this local portfolio demo. This project does not claim a production deployment, authentication layer, or production database.
 - [`requirements-tested.txt`](requirements-tested.txt) records the exact runtime versions tested for this evidence; `requirements.txt`, Docker, and CI all install that same snapshot.
+
+## Addendum — 2026-12-28 (append-only; the 2026-11-16 snapshot above is unchanged)
+
+External portfolio feedback asked for false-alarm/missed cases and evaluation conditions to be disclosed together. A new dated document — [docs/false_alarm_missed_disclosure_20261228.md](docs/false_alarm_missed_disclosure_20261228.md) — publishes the confusion matrix behind the same 2026-11-16 metrics (test 750: TN 247, false alarms 155/402 normals = 38.6%, missed defects 45/348 = 12.9%, TP 303) with a reproducible SQLite query and the full evaluation conditions (synthetic seed-42 data, chronological 70/15/15 split, RandomForest `20261116_230743`, threshold 0.4700 tuned on the validation split). No model was retrained and no metric above was recomputed.

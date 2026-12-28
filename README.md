@@ -16,7 +16,7 @@
 >
 > **구현** — 타임스탬프가 있는 원본 데이터는 시간 순서로 분할해 미래 정보 누수를 막고, RandomForest·Isolation Forest, SHAP, KS/PSI 드리프트 감지와 Flask 대시보드를 Docker 파이프라인으로 구성했습니다. SQLite에는 합성 데이터 실행 이력, 센서 관측, held-out test 예측, 모델 artifact checksum·test 지표, 드리프트 결과를 저장합니다.
 >
-> **결과** — 최신 수치는 실행 시 SQLite의 `model_metrics`에서 자동 생성되는 [최신 모델 성능 증빙](docs/latest_model_metrics.md)을 확인합니다. 합성 데이터 기반 결과이므로 실제 생산 라인 성능을 주장하지 않습니다.
+> **결과** — 최신 수치는 실행 시 SQLite의 `model_metrics`에서 자동 생성되는 [최신 모델 성능 증빙](docs/latest_model_metrics.md)을 확인합니다. 오경보·누락 원시 카운트와 평가 조건은 [오경보·누락 공개](docs/false_alarm_missed_disclosure_20261228.md)에서 함께 봅니다(정상 38.6% 오경보·불량 12.9% 누락·경보 정확률 66.2%). 합성 데이터 기반 결과이므로 실제 생산 라인 성능을 주장하지 않습니다.
 >
 > **실행** — [Docker·로컬 실행 방법](#quick-start)으로 전체 파이프라인과 대시보드를 재현할 수 있습니다.
 
