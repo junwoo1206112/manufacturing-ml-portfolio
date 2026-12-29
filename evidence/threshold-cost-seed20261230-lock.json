@@ -1,0 +1,37 @@
+{
+  "purpose": "new synthetic threshold-cost follow-up; not independent real factory data",
+  "seed": 20261230,
+  "rows": 5000,
+  "dataset_csv_sha256": "9163613c1bb3851657c07e7ea749cdd78e579e124e60c551ccec6d559f340b04",
+  "split_index_sha256": {
+    "train": "221ee1952d024cf85239380e37c412a9822c29b10ea7d34f02efe51388592a19",
+    "validation": "37f61dec213ae2fe8a604ef775486d2499772a02f12d7cafb76d3fb99eb932fa",
+    "test": "9be894f2918ab4b66baff6e9e31c26d330e7f60d79156b28d6b022dfe2bd2120"
+  },
+  "split_sizes": {
+    "train": 3500,
+    "validation": 750,
+    "test": 750
+  },
+  "old_data_exact_feature_label_overlap": 0,
+  "source_hashes": {
+    "experiments/threshold_cost_followup.py": "aa90300f2869c808dec9173c78bed15289d44782fc59788036590050fd9a02bf",
+    "src/data_generator.py": "54ccc729d8a001c643c078b74aa6b11a05a688885073965ecfd842961d408667",
+    "src/quality_predictor.py": "7a9ca840a6ce81eaef94a15b3bcafca49090666e3b7512a88069b3d307018cd6",
+    "src/config.py": "1afe3865aa44c040ed83656d551966c318435f0a9cecbc139ce0db0fa17fd818"
+  },
+  "threshold_candidates": [
+    0.2,
+    0.3,
+    0.4,
+    0.47,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "false_negative_to_false_positive_cost_ratios": [
+    5,
+    10
+  ],
+  "source_commit": "965181f91abbe11e0fef193b68b51543185b29d1"
+}
