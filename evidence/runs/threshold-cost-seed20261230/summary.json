@@ -1,0 +1,70 @@
+{
+  "lock_sha256": "876160d659f43265786b29705e525344ffd2176d1188ad884a70d2c2e04333e2",
+  "source_commit": "965181f91abbe11e0fef193b68b51543185b29d1",
+  "validation_choice": {
+    "fn_cost_5": {
+      "threshold": 0.3,
+      "weighted_cost": 374
+    },
+    "fn_cost_10": {
+      "threshold": 0.2,
+      "weighted_cost": 445
+    }
+  },
+  "test_results": {
+    "f1": {
+      "threshold": 0.54,
+      "n": 750,
+      "normal": 382,
+      "defect": 368,
+      "tn": 293,
+      "fp": 89,
+      "fn": 121,
+      "tp": 247,
+      "false_alarm_rate": 0.23298429319371727,
+      "miss_rate": 0.328804347826087,
+      "alert_precision": 0.7351190476190477,
+      "recall": 0.6711956521739131,
+      "review_count": 336,
+      "validation_f1": 0.6745762711864407,
+      "test_cost_fn_5": 694,
+      "test_cost_fn_10": 1299
+    },
+    "fn_cost_5": {
+      "threshold": 0.3,
+      "n": 750,
+      "normal": 382,
+      "defect": 368,
+      "tn": 148,
+      "fp": 234,
+      "fn": 20,
+      "tp": 348,
+      "false_alarm_rate": 0.612565445026178,
+      "miss_rate": 0.05434782608695652,
+      "alert_precision": 0.5979381443298969,
+      "recall": 0.9456521739130435,
+      "review_count": 582,
+      "test_cost_fn_5": 334,
+      "test_cost_fn_10": 434
+    },
+    "fn_cost_10": {
+      "threshold": 0.2,
+      "n": 750,
+      "normal": 382,
+      "defect": 368,
+      "tn": 74,
+      "fp": 308,
+      "fn": 4,
+      "tp": 364,
+      "false_alarm_rate": 0.806282722513089,
+      "miss_rate": 0.010869565217391304,
+      "alert_precision": 0.5416666666666666,
+      "recall": 0.9891304347826086,
+      "review_count": 672,
+      "test_cost_fn_5": 328,
+      "test_cost_fn_10": 348
+    }
+  },
+  "raw_predictions_sha256": "30ed621a14c556dfcf3f32fa2aedcb993dad7cdffb39612a31c74654abefdbfd",
+  "model_artifact_sha256": "0cb86f3467c899a4aad6f9fe171f09bad8b2e1a788f59de28a03e7958e996109"
+}
